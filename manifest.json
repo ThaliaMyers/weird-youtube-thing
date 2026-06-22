@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Thumbnail Overlay",
+  "version": "1.0",
+  "content_scripts": [
+    {
+      "matches": ["*://*.youtube.com/*"],
+      "css": ["content.css"]
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["the-image.png"],
+      "matches": ["*://*.youtube.com/*"]
+    }
+  ]
+}

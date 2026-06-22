@@ -1,0 +1,11 @@
+.ytThumbnailViewModelImage::before {
+  content: ''!important;
+  position: absolute!important;
+  inset: 0!important;
+  background-image: url('chrome-extension://__MSG_@@extension_id__/the-image.png')!important;
+  background-size: 100px 100px!important;
+  background-repeat: no-repeat!important;
+  background-position: bottom left!important;
+  pointer-events: none!important;
+  z-index: 1!important;
+}
